@@ -1,0 +1,84 @@
+{
+  "project": {
+    "name": "Mein Projekt",
+    "description": "Kurze Projektbeschreibung",
+    "labels": [
+      { "name": "epic:frontend",  "color": "185FA5", "description": "Frontend-Aufgaben" },
+      { "name": "epic:backend",   "color": "0F6E56", "description": "Backend-Aufgaben" },
+      { "name": "epic:devops",    "color": "534AB7", "description": "Infrastruktur & Deployment" },
+      { "name": "priority:high",  "color": "A32D2D", "description": "Hohe Prioritaet" },
+      { "name": "priority:medium","color": "854F0B", "description": "Mittlere Prioritaet" },
+      { "name": "priority:low",   "color": "3B6D11", "description": "Niedrige Prioritaet" }
+    ],
+    "milestones": [
+      {
+        "title": "Phase 1 – Basis",
+        "description": "Grundlegende Funktionen",
+        "due_on": "2025-09-01T00:00:00Z"
+      },
+      {
+        "title": "Phase 2 – Erweiterung",
+        "description": "Weitere Features",
+        "due_on": "2025-10-01T00:00:00Z"
+      }
+    ]
+  },
+  "issues": [
+    {
+      "id": "SETUP-001",
+      "title": "[SETUP-001] Repository anlegen",
+      "body": "## Beschreibung\nRepository auf GitHub anlegen und Grundstruktur einrichten.\n\n## Akzeptanzkriterien\n- [ ] Repository erstellt\n- [ ] README.md angelegt\n- [ ] .gitignore konfiguriert\n- [ ] Branch-Strategie definiert (main, develop, feature/*)\n\n## Story Points\n**1 SP**",
+      "labels": ["epic:devops", "priority:high"],
+      "milestone": 1
+    },
+    {
+      "id": "SETUP-002",
+      "title": "[SETUP-002] CI/CD Pipeline einrichten",
+      "body": "## Beschreibung\nAutomatisierte Build- und Test-Pipeline mit GitHub Actions.\n\n## Akzeptanzkriterien\n- [ ] Workflow bei Push auf main\n- [ ] Build laeuft automatisch durch\n- [ ] Tests werden ausgefuehrt\n- [ ] Status-Badge im README\n\n## Story Points\n**2 SP**",
+      "labels": ["epic:devops", "priority:medium"],
+      "milestone": 1
+    },
+    {
+      "id": "FE-001",
+      "title": "[FE-001] Startseite erstellen",
+      "body": "## Beschreibung\nLandingpage mit Navigation und Einstiegspunkt der Anwendung.\n\n## Akzeptanzkriterien\n- [ ] Navigation mit allen Hauptbereichen\n- [ ] Responsive fuer Mobile und Desktop\n- [ ] Ladezeit unter 2 Sekunden\n\n## Story Points\n**3 SP**",
+      "labels": ["epic:frontend", "priority:high"],
+      "milestone": 1
+    },
+    {
+      "id": "FE-002",
+      "title": "[FE-002] Login-Seite bauen",
+      "body": "## Beschreibung\nAuthentifizierungsformular fuer bestehende Nutzer.\n\n## Akzeptanzkriterien\n- [ ] Formular mit E-Mail und Passwort\n- [ ] Validierung mit Fehlermeldungen\n- [ ] Weiterleitung nach erfolgreichem Login\n- [ ] Loading-Zustand waehrend Anfrage\n\n## Story Points\n**2 SP**",
+      "labels": ["epic:frontend", "priority:high"],
+      "milestone": 1
+    },
+    {
+      "id": "BE-001",
+      "title": "[BE-001] Datenbank einrichten",
+      "body": "## Beschreibung\nDatenbankschema und Migrationen anlegen.\n\n## Akzeptanzkriterien\n- [ ] Datenbankverbindung konfiguriert\n- [ ] Erste Migration erstellt\n- [ ] Lokale Entwicklungsumgebung laeuft\n- [ ] Verbindung aus Docker Compose heraus funktioniert\n\n## Story Points\n**2 SP**",
+      "labels": ["epic:backend", "priority:high"],
+      "milestone": 1
+    },
+    {
+      "id": "BE-002",
+      "title": "[BE-002] REST API Grundstruktur",
+      "body": "## Beschreibung\nBasis-Setup fuer die REST API inkl. Fehlerbehandlung und Logging.\n\n## Akzeptanzkriterien\n- [ ] API-Server startet auf Port 8080\n- [ ] Globale Fehlerbehandlung implementiert\n- [ ] Logging konfiguriert\n- [ ] Health-Endpoint /health erreichbar\n\n## Story Points\n**2 SP**",
+      "labels": ["epic:backend", "priority:high"],
+      "milestone": 1
+    },
+    {
+      "id": "FE-003",
+      "title": "[FE-003] Dashboard-Uebersicht",
+      "body": "## Beschreibung\nHauptansicht nach dem Login mit Uebersicht aller relevanten Informationen.\n\n## Akzeptanzkriterien\n- [ ] Kennzahlen auf einen Blick\n- [ ] Navigation zu Unterbereichen\n- [ ] Daten werden vom Backend geladen\n- [ ] Leerzustand fuer neue Nutzer\n\n## Story Points\n**3 SP**",
+      "labels": ["epic:frontend", "priority:medium"],
+      "milestone": 2
+    },
+    {
+      "id": "BE-003",
+      "title": "[BE-003] Nutzer-Authentifizierung",
+      "body": "## Beschreibung\nJWT-basierte Authentifizierung fuer alle API-Endpoints.\n\n## Akzeptanzkriterien\n- [ ] POST /auth/register – Registrierung\n- [ ] POST /auth/login – Login gibt JWT zurueck\n- [ ] Geschuetzte Endpoints erfordern gueltigen Token\n- [ ] Token laeuft nach 24h ab\n\n## Story Points\n**3 SP**",
+      "labels": ["epic:backend", "priority:high"],
+      "milestone": 1
+    }
+  ]
+}

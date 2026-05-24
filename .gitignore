@@ -1,0 +1,11 @@
+# Persoenliche Ticket-Datei – nicht ins Repository einchecken!
+tickets.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.suo
